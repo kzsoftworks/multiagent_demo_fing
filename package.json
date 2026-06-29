@@ -1,0 +1,22 @@
+{
+  "name": "multiagent-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo de sistema multi-agente con Mastra - patrón Supervisor",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "mastra dev",
+    "build": "mastra build"
+  },
+  "dependencies": {
+    "@mastra/core": "latest",
+    "mastra": "latest",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "typescript": "latest"
+  }
+}
